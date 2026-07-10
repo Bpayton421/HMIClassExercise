@@ -1,0 +1,6 @@
+{
+  "name": "Behavioral Healthcare AI Agent Portal",
+  "description": "Collaborative clinical analysis portal with four specialized AI agents to analyze patient experience data, manage complaint triage, and monitor healthcare quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
